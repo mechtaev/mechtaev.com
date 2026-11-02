@@ -1805,7 +1805,8 @@
                     "date": { "year": 2026, "month": 11, "day": 2 },
                     "content": [ "lecture" ],
                     "materials": [
-                        { "title": "Specification, Verification, and Testing" }
+                        { "title": "Specification and Testing", "file": "pku-10100024-clai-26_27-specification.pdf" },
+                        { "title": "Specification and Testing (Lean file)", "file": "pku-10100024-clai-26_27-specification.lean" }
                     ]
                 },
                 {
