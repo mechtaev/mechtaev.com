@@ -1813,7 +1813,8 @@
                     "date": { "year": 2026, "month": 11, "day": 9 },
                     "content": [ "lecture" ],
                     "materials": [
-                        { "title": "Effects and Monads" }
+                        { "title": "Effects and Monads", "file": "pku-10100024-clai-26_27-monads.pdf" },
+                        { "title": "Effects and Monads (Lean file)", "file": "pku-10100024-clai-26_27-monads.lean" }
                     ]
                 },
                 {
