@@ -1790,7 +1790,8 @@
                     "content": [ "lecture" ],
                     "materials": [
                         { "title": "Equality, and Sets as Predicates", "file": "pku-10100024-clai-26_27-equality-sets.pdf" },
-                        { "title": "Equality, and Sets as Predicates (Lean file)", "file": "pku-10100024-clai-26_27-equality-sets.lean" }
+                        { "title": "Equality, and Sets as Predicates (Lean file)", "file": "pku-10100024-clai-26_27-equality-sets.lean" },
+                        { "title": "Exercise 6.1", "file": "pku-10100024-clai-26_27-exercise-6-1.pdf" }
                     ]
                 },
                 {
@@ -1798,7 +1799,8 @@
                     "content": [ "lecture" ],
                     "materials": [
                         { "title": "Numbers, Induction, and Inductive Types", "file": "pku-10100024-clai-26_27-inductive-types.pdf" },
-                        { "title": "Numbers, Induction, and Inductive Types (Lean file)", "file": "pku-10100024-clai-26_27-inductive-types.lean" }
+                        { "title": "Numbers, Induction, and Inductive Types (Lean file)", "file": "pku-10100024-clai-26_27-inductive-types.lean" },
+                        { "title": "Exercise 7.1", "file": "pku-10100024-clai-26_27-exercise-7-1.pdf" }
                     ]
                 },
                 {
@@ -1806,7 +1808,8 @@
                     "content": [ "lecture" ],
                     "materials": [
                         { "title": "Specification and Testing", "file": "pku-10100024-clai-26_27-specification.pdf" },
-                        { "title": "Specification and Testing (Lean file)", "file": "pku-10100024-clai-26_27-specification.lean" }
+                        { "title": "Specification and Testing (Lean file)", "file": "pku-10100024-clai-26_27-specification.lean" },
+                        { "title": "Exercise 8.1", "file": "pku-10100024-clai-26_27-exercise-8-1.pdf" }
                     ]
                 },
                 {
@@ -1814,14 +1817,16 @@
                     "content": [ "lecture" ],
                     "materials": [
                         { "title": "Effects and Monads", "file": "pku-10100024-clai-26_27-monads.pdf" },
-                        { "title": "Effects and Monads (Lean file)", "file": "pku-10100024-clai-26_27-monads.lean" }
+                        { "title": "Effects and Monads (Lean file)", "file": "pku-10100024-clai-26_27-monads.lean" },
+                        { "title": "Exercise 9.1", "file": "pku-10100024-clai-26_27-exercise-9-1.pdf" }
                     ]
                 },
                 {
                     "date": { "year": 2026, "month": 11, "day": 16 },
                     "content": [ "lecture" ],
                     "materials": [
-                        { "title": "Hoare Logic" }
+                        { "title": "Hoare Logic", "file": "pku-10100024-clai-26_27-hoare-logic.pdf" },
+                        { "title": "Hoare Logic (Lean file)", "file": "pku-10100024-clai-26_27-hoare-logic.lean" }
                     ]
                 },
                 {
