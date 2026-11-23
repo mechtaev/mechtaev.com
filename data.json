@@ -1826,14 +1826,16 @@
                     "content": [ "lecture" ],
                     "materials": [
                         { "title": "Hoare Logic", "file": "pku-10100024-clai-26_27-hoare-logic.pdf" },
-                        { "title": "Hoare Logic (Lean file)", "file": "pku-10100024-clai-26_27-hoare-logic.lean" }
+                        { "title": "Hoare Logic (Lean file)", "file": "pku-10100024-clai-26_27-hoare-logic.lean" },
+                        { "title": "Exercise 10.1", "file": "pku-10100024-clai-26_27-exercise-10-1.pdf" }
                     ]
                 },
                 {
                     "date": { "year": 2026, "month": 11, "day": 23 },
                     "content": [ "lecture" ],
                     "materials": [
-                        { "title": "Weakest Preconditions" }
+                        { "title": "Weakest Preconditions", "file": "pku-10100024-clai-26_27-weakest-preconditions.pdf" },
+                        { "title": "Weakest Preconditions (Lean file)", "file": "pku-10100024-clai-26_27-weakest-preconditions.lean" }
                     ]
                 },
                 {
