@@ -1835,14 +1835,16 @@
                     "content": [ "lecture" ],
                     "materials": [
                         { "title": "Weakest Preconditions", "file": "pku-10100024-clai-26_27-weakest-preconditions.pdf" },
-                        { "title": "Weakest Preconditions (Lean file)", "file": "pku-10100024-clai-26_27-weakest-preconditions.lean" }
+                        { "title": "Weakest Preconditions (Lean file)", "file": "pku-10100024-clai-26_27-weakest-preconditions.lean" },
+                        { "title": "Exercise 11.1", "file": "pku-10100024-clai-26_27-exercise-11-1.pdf" }
                     ]
                 },
                 {
                     "date": { "year": 2026, "month": 11, "day": 30 },
                     "content": [ "lecture" ],
                     "materials": [
-                        { "title": "Loops, Invariants and Verification Conditions" }
+                        { "title": "Loops", "file": "pku-10100024-clai-26_27-loops.pdf" },
+                        { "title": "Loops (Lean file)", "file": "pku-10100024-clai-26_27-loops.lean" }
                     ]
                 },
                 {
