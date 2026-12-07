@@ -1844,14 +1844,16 @@
                     "content": [ "lecture" ],
                     "materials": [
                         { "title": "Loops", "file": "pku-10100024-clai-26_27-loops.pdf" },
-                        { "title": "Loops (Lean file)", "file": "pku-10100024-clai-26_27-loops.lean" }
+                        { "title": "Loops (Lean file)", "file": "pku-10100024-clai-26_27-loops.lean" },
+                        { "title": "Exercise 12.1", "file": "pku-10100024-clai-26_27-exercise-12-1.pdf" }
                     ]
                 },
                 {
                     "date": { "year": 2026, "month": 12, "day": 7 },
                     "content": [ "lecture" ],
                     "materials": [
-                        { "title": "Verification-Condition Generation" }
+                        { "title": "Verification Conditions", "file": "pku-10100024-clai-26_27-verification-conditions.pdf" },
+                        { "title": "Verification Conditions (Lean file)", "file": "pku-10100024-clai-26_27-verification-conditions.lean" }
                     ]
                 },
                 {
