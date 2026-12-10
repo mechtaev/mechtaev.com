@@ -9,8 +9,14 @@
         "twitter": "x.com/sergey_mechtaev",
         "linkedin": "www.linkedin.com/in/sergey-mechtaev-6470aa218",
         "scholar": "https://scholar.google.com/citations?user=XTFR93cAAAAJ&hl=en",
-        "dblp": "https://dblp.uni-trier.de/pers/hd/m/Mechtaev:Sergey"
-        
+        "dblp": "https://dblp.uni-trier.de/pers/hd/m/Mechtaev:Sergey",
+        "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57021983800",
+        "memberships": [
+            {"society": "Association for Computing Machinery", "society_short": "ACM", "grade": "Member"},
+            {"society": "Institute of Electrical and Electronics Engineers", "society_short": "IEEE", "grade": "Member"},
+            {"society": "China Computer Federation", "society_short": "CCF", "society_zh": "中国计算机学会", "grade": "Member"}
+        ]
+
     },
    "education": [
         {
@@ -1194,12 +1200,10 @@
             "funder_zh": "国家自然科学基金",
             "call": "Excellent Young Scientists Fund (Overseas)",
             "call_zh": "优秀青年科学基金项目（海外）",
-            "description": "For my proposal \"Symbolic Executon of Datalog for Program Repair\"",
+            "description": "For my proposal \"Symbolic Execution of Datalog for Program Repair\"",
             "amount": 1400000,
             "currency": "RMB",
-            "year": 2024,
-            "start": { "month": 1, "year": 2027 },
-            "end": { "month": 12, "year": 2028 }
+            "year": 2024
         },
         {
             "type": "award",
@@ -1415,6 +1419,15 @@
         }
     ],
     "service": [
+        {
+            "venue": "IEEE Transactions on Software Engineering",
+            "venue_short": "TSE",
+            "role": "Associate Editor",
+            "year": 2027,
+            "start": {"month": 1, "year": 2027},
+            "end": {"month": 12, "year": 2028},
+            "term": "2+2 years (initial term 2027–2028, renewable for two more years)"
+        },
         {
             "venue": "International Conference on Software Engineering",
             "venue_short": "ICSE",

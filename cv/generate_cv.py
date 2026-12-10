@@ -157,13 +157,19 @@ def build_context(data: dict) -> dict:
             "detail": " ".join(detail_parts),
         })
 
-    service_order = ["Co-chair", "Program committee"]
+    def service_venue(s: dict) -> str:
+        # Multi-year roles (e.g. journal editorships) carry start/end.
+        if "start" in s and "end" in s:
+            return (f"{esc(s['venue'])} ({esc(s['venue_short'])}), "
+                    f"{s['start']['year']}--{s['end']['year']}")
+        return f"{esc(s['venue_short'])}'{s['year'] % 100:02d}"
+
+    service_order = ["Associate Editor", "Co-chair", "Program committee"]
     service = []
     for role in service_order:
         entries = [s for s in data["service"] if s["role"] == role]
         if entries:
-            venues = ", ".join(f"{esc(s['venue_short'])}'{s['year'] % 100:02d}"
-                               for s in entries)
+            venues = ", ".join(service_venue(s) for s in entries)
             service.append({"role": esc(role), "venues": venues})
 
     return {
