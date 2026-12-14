@@ -1867,7 +1867,8 @@
                     "materials": [
                         { "title": "Verification Conditions", "file": "pku-10100024-clai-26_27-verification-conditions.pdf" },
                         { "title": "Verification Conditions (Lean file)", "file": "pku-10100024-clai-26_27-verification-conditions.lean" },
-                        { "title": "Verification Assignment", "file": "pku-10100024-clai-26_27-verification-assignment.pdf" }
+                        { "title": "Verification Assignment", "file": "pku-10100024-clai-26_27-verification-assignment.pdf" },
+                        { "title": "Exercise 13.1", "file": "pku-10100024-clai-26_27-exercise-13-1.pdf" }
                     ]
                 },
                 {
